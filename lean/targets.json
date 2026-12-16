@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-224302-6524-EveryErdosSelfridgePrimeClassIsInfinite",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e8ac9025bf7a471d9603cc5728b003f618c50d2fb801cdb1fe065e2da2c6d855",
+      "source": {
+        "revision": "e9a29f8648f69a892404f5d5482b09993c67712a",
+        "path": "README.md",
+        "sha256": "863f91d2cf0bb2849fe972158754376ea9a86e8d3e8a6ea419c45cebf27fd09b",
+        "authors": [
+          "Paul Erdős",
+          "John L. Selfridge"
+        ],
+        "locator": "Paul Erdős, Problems in number theory and combinatorics (1977). Printed p. 53, the paragraph beginning “It seems certain that there are infinitely many primes in all the classes”.",
+        "prior_credit": "Erdős credits the classification to himself and John L. Selfridge and reports their expectation that every class is infinite. Guy records the classification in A18."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does every positive integer class index $r$ have infinitely many primes in its class?",
+          "title": "Infinitude of primes in every Erdős–Selfridge plus class",
+          "value": "The target states infinitude for every positive class index under the recursive classification, including the first class."
+        },
+        "zh": {
+          "statement": "对每个正整数 $r$，第 $r$ 级是否都有无穷多个素数？",
+          "title": "埃尔德什–塞尔弗里奇加一分级中每级的素数无限性",
+          "value": "形式化目标覆盖每一个正整数级别的无限性，包括优先定义的第一级。"
+        }
+      }
+    }
+  }
 }
